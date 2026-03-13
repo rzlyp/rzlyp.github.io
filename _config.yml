@@ -1,2 +1,57 @@
+# GitHub Pages Jekyll Configuration
+# Portfolio: Rizal Yogi Pratama - Tech Lead & Software Engineer
+
+title: Rizal Yogi Pratama | Tech Lead & Software Engineer
+description: >-
+  Experienced Tech Lead & Senior Software Engineer with 7+ years building
+  high-availability SaaS platforms. Expert in Node.js, Laravel, Go, AWS, Vue.js.
+  Open to new opportunities in Backend, Fullstack, DevOps, or Tech Lead roles.
+
+url: "https://rzlyp.github.io"
+baseurl: ""
+
+# Author info
+author:
+  name: Rizal Yogi Pratama
+  email: rizalyogip@gmail.com
+  linkedin: https://linkedin.com/in/rzlyp
+  github: https://github.com/rzlyp
+  medium: https://medium.com/@rzlyp
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+
+# Exclude from build
+exclude:
+  - README.md
+  - LICENSE
+  - CNAME
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+
+# Plugins
 plugins:
+  - jekyll-sitemap
   - jekyll-seo-tag
+
+# SEO
+twitter:
+  username: rzlyp
+  card: summary_large_image
+
+social:
+  name: Rizal Yogi Pratama
+  links:
+    - https://linkedin.com/in/rzlyp
+    - https://github.com/rzlyp
+    - https://medium.com/@rzlyp
+
+# Default front matter
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /og-image.png
