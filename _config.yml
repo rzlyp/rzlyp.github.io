@@ -1,11 +1,11 @@
 # GitHub Pages Jekyll Configuration
-# Portfolio: Rizal Yogi Pratama - Tech Lead & Software Engineer
+# Portfolio: Rizal Yogi Pratama - Senior Software Engineer
 
-title: Rizal Yogi Pratama | Tech Lead & Software Engineer
+title: Rizal Yogi Pratama | Senior Software Engineer
 description: >-
-  Experienced Tech Lead & Senior Software Engineer with 7+ years building
-  high-availability SaaS platforms. Expert in Node.js, Laravel, Go, AWS, Vue.js.
-  Open to new opportunities in Backend, Fullstack, DevOps, or Tech Lead roles.
+  Senior Software Engineer at 2Viz, formerly Tech Lead at appliance.io.
+  8+ years building high-availability SaaS platforms with Node.js, Laravel,
+  Go, AWS and Vue.js.
 
 url: "https://rzlyp.github.io"
 baseurl: ""
